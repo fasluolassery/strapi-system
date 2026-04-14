@@ -1,0 +1,79 @@
+{
+  "kind": "singleType",
+  "collectionName": "homes",
+  "info": {
+    "singularName": "home",
+    "pluralName": "homes",
+    "displayName": "Home Page",
+    "description": "Premium Enterprise Home Dashboard"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Hero_Title": {
+      "type": "string",
+      "default": "Crafting Digital Reality.",
+      "required": true
+    },
+    "Hero_Subtitle": {
+      "type": "text",
+      "default": "A clean, performant, and enterprise-grade backend integration powered by Strapi and Next.js.",
+      "required": true
+    },
+    "Hero_Media": {
+      "type": "media",
+      "multiple": false,
+      "required": false,
+      "allowedTypes": [
+        "images",
+        "videos"
+      ]
+    },
+    "Hero_CTA_Text": {
+      "type": "string",
+      "default": "Start Exploring"
+    },
+    "Hero_Label": {
+      "type": "string",
+      "default": "Premium Digital Archive"
+    },
+    "Featured_Videos_Title": {
+      "type": "string",
+      "default": "Cinematic Works"
+    },
+    "Videos_Subtitle": {
+      "type": "text",
+      "default": "Our high-quality video productions from the latest archive."
+    },
+    "Videos_ViewAll_Label": {
+      "type": "string",
+      "default": "View All Videos"
+    },
+    "Featured_Audios_Title": {
+      "type": "string",
+      "default": "Sonic Exploration"
+    },
+    "Audios_Subtitle": {
+      "type": "text",
+      "default": "Premium audio streams for immersive listening."
+    },
+    "Audios_ViewAll_Label": {
+      "type": "string",
+      "default": "Explore Audio Library"
+    },
+    "Featured_Books_Title": {
+      "type": "string",
+      "default": "The Shelf"
+    },
+    "Books_Subtitle": {
+      "type": "text",
+      "default": "Digital publications and strategic wisdom."
+    },
+    "Books_ViewAll_Label": {
+      "type": "string",
+      "default": "View All Books"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "book_pages",
+  "info": {
+    "singularName": "book-page",
+    "pluralName": "book-pages",
+    "displayName": "Book Page",
+    "description": "Settings for the Book listing page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "required": true,
+      "default": "The Knowledge Hub"
+    },
+    "Subtitle": {
+      "type": "text",
+      "default": "Deep dives into strategy, wisdom, and digital foresight."
+    },
+    "Discovery_Label": {
+      "type": "string",
+      "default": "Book Archive"
+    }
+  }
+}

@@ -1,0 +1,29 @@
+{
+    "kind": "singleType",
+    "collectionName": "audio_pages",
+    "info": {
+        "singularName": "audio-page",
+        "pluralName": "audio-pages",
+        "displayName": "Audio Page",
+        "description": "Settings for the Audio listing page"
+    },
+    "options": {
+        "draftAndPublish": true
+    },
+    "pluginOptions": {},
+    "attributes": {
+        "Title": {
+            "type": "string",
+            "required": true,
+            "default": "Sonic Experience"
+        },
+        "Subtitle": {
+            "type": "text",
+            "default": "Immerse yourself in our premium audio content."
+        },
+        "Discovery_Label": {
+            "type": "string",
+            "default": "Audio Archive"
+        }
+    }
+}

@@ -1,0 +1,29 @@
+{
+  "kind": "singleType",
+  "collectionName": "video_pages",
+  "info": {
+    "singularName": "video-page",
+    "pluralName": "video-pages",
+    "displayName": "Video Page",
+    "description": "Settings for the Video listing page"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {},
+  "attributes": {
+    "Title": {
+      "type": "string",
+      "required": true,
+      "default": "Visual Storytelling"
+    },
+    "Subtitle": {
+      "type": "text",
+      "default": "Explore our collection of high-impact video productions."
+    },
+    "Discovery_Label": {
+      "type": "string",
+      "default": "Video Archive"
+    }
+  }
+}
